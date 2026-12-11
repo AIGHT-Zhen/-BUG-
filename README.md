@@ -7,9 +7,7 @@
 
 # 记忆管理局 · 软盘容器（BUG人容器）V1.0.2
 
-> 加入存储功能的软盘流麻——可以写点 BUG 放进去了（划掉）
-
-> 谁不想在去拷文件的时候，掏出神奇记管周边狠狠展示厨力～
+> 去寻找那些闪闪发亮的东西！
 
 [![Bilibili 装配演示](https://img.shields.io/badge/Bilibili-装配演示-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV11QCAzjEoy/)
 

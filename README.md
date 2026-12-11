@@ -9,8 +9,6 @@
 
 > 去寻找那些闪闪发亮的东西！
 
-[![Bilibili 装配演示](https://img.shields.io/badge/Bilibili-装配演示-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://www.bilibili.com/video/BV11QCAzjEoy/)
-
 ---
 
 ## 目录
@@ -136,6 +134,8 @@ BUG人容器/
     ├── BUG人容器.zip                 # PCB 工程文件
     └── BOM_Board2_PCB2_2026-12-11.xlsx   # 贴片 BOM
 ```
+
+[PCB 开源工程（OSHWHub）](https://oshwhub.com/aight_zhen/project_ycpyaphm)
 
 ---
 
